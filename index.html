@@ -15,13 +15,14 @@
     <noscript><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"></noscript>
     <link rel="preload" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.min.css" rel="stylesheet"></noscript>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
     <!-- Google fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="preload" as="image" href="/static/image/hero-image1.webp" fetchpriority="high">
+    <link rel="preload" as="image" href="/static/image/hero-image1-mobile.webp" media="(max-width: 768px)" fetchpriority="high">
+
+    <link rel="preload" as="image" href="/static/image/hero-image1.webp" media="(min-width: 769px)" fetchpriority="high">
     <script type="application/ld+json">
             {
             "@context": "https://schema.org",
@@ -174,6 +175,15 @@
 
     <!-- Hero Banner -->
         <div class="hero">
+             <picture class="hero-mobile-image">
+                <source media="(max-width: 768px)" srcset="/static/image/hero-image1-mobile.webp">
+                <img src="/static/image/hero-image1.webp"
+                    alt=""
+                    width="1920"
+                    height="1080"
+                    fetchpriority="high"
+                    decoding="async">
+            </picture>
             <div class="container" >
                 <div class="hero-mainContent">
                     <div class="hero-content">
@@ -983,202 +993,7 @@
         </div>
         </section>
 
-        <!-- Instagram reels -->
-        <div class="instagram-reels">
-            <div class="reels-heading">
-                <h2>Construction Reels</h2>
-                <p>Daily Site Progress & Project Update</p>
-            </div>
-
-            <div class="swiper reels-slider">
-
-                <div class="swiper-wrapper">
-
-                    <div class="swiper-slide">
-                         <div class="reel-card">
-                        <blockquote
-                            class="instagram-media"
-                            data-instgrm-permalink="https://www.instagram.com/reel/DaiDjjrOxdr/?igsh=ZmI3bnBicXJnY256"
-                            data-instgrm-version="14">
-                        </blockquote>
-
-                        <div class="reel-box">
-                            <div class="reel-icons">
-
-                                <a href="https://www.instagram.com/reel/DaiDjjrOxdr/?igsh=ZmI3bnBicXJnY256" target="_blank">
-                                    <i class="fa-regular fa-heart"></i>
-                                    <span>Like</span>
-                                </a>
-
-                                <a href="https://www.instagram.com/reel/DaiDjjrOxdr/?igsh=ZmI3bnBicXJnY256" target="_blank">
-                                    <i class="fa-regular fa-comment"></i>
-                                    <span>Comment</span>
-                                </a>
-
-                                <a href="https://www.instagram.com/reel/DaiDjjrOxdr/?igsh=ZmI3bnBicXJnY256" target="_blank">
-                                    <i class="fa-solid fa-paper-plane"></i>
-                                    <span>Share</span>
-                                </a>
-
-                                <a href="https://www.instagram.com/reel/DaiDjjrOxdr/?igsh=ZmI3bnBicXJnY256" target="_blank">
-                                    <i class="fa-regular fa-bookmark"></i>
-                                    <span>Save</span>
-                                </a>
-
-                            </div>
-
-                            <div class="reel-content">
-                                <h3>Trench Work Concrete</h3>
-                                <p>📍 Airport Project</p>
-                                <span>#Construction #ConcreteTrench</span>
-                            </div>
-                        </div>
-
-                    </div>
-                    </div>
-
-                    <div class="swiper-slide">
-                        <div class="reel-card">
-                        <blockquote
-                            class="instagram-media"
-                            data-instgrm-permalink="https://www.instagram.com/reel/DanMfsvB-Ay/?igsh=MTJ6d2g4ZWVqbGxmMg=="
-                            data-instgrm-version="14">
-                        </blockquote>
-
-                        <div class="reel-box">
-                            <div class="reel-icons">
-
-                                <a href="https://www.instagram.com/reel/DanMfsvB-Ay/?igsh=MTJ6d2g4ZWVqbGxmMg==" target="_blank">
-                                    <i class="fa-regular fa-heart"></i>
-                                    <span>Like</span>
-                                </a>
-
-                                <a href="https://www.instagram.com/reel/DanMfsvB-Ay/?igsh=MTJ6d2g4ZWVqbGxmMg==" target="_blank">
-                                    <i class="fa-regular fa-comment"></i>
-                                    <span>Comment</span>
-                                </a>
-
-                                <a href="https://www.instagram.com/reel/DanMfsvB-Ay/?igsh=MTJ6d2g4ZWVqbGxmMg==" target="_blank">
-                                    <i class="fa-solid fa-paper-plane"></i>
-                                    <span>Share</span>
-                                </a>
-
-                                <a href="https://www.instagram.com/reel/DanMfsvB-Ay/?igsh=MTJ6d2g4ZWVqbGxmMg==" target="_blank">
-                                    <i class="fa-regular fa-bookmark"></i>
-                                    <span>Save</span>
-                                </a>
-
-                            </div>
-
-                            <div class="reel-content">
-                                <h3>New Project Bhoomi Pooja</h3>
-                                <p>📍Andrahalli Bangalore</p>
-                                <span>#Projectlaunch #bhoompooja</span>
-                            </div>
-                        </div>
-
-                    </div>
-                    </div>
-
-                    <div class="swiper-slide">
-                        <div class="reel-card">
-                        <blockquote
-                            class="instagram-media"
-                            data-instgrm-permalink="https://www.instagram.com/reel/DZzuuRrB6fj/?igsh=MWhvMnVkMnJ1ZmpkdA=="
-                            data-instgrm-version="14">
-                        </blockquote>
-
-                        <div class="reel-box">
-                            <div class="reel-icons">
-
-                                <a href="https://www.instagram.com/reel/DZzuuRrB6fj/?igsh=MWhvMnVkMnJ1ZmpkdA==" target="_blank">
-                                    <i class="fa-regular fa-heart"></i>
-                                    <span>Like</span>
-                                </a>
-
-                                <a href="https://www.instagram.com/reel/DZzuuRrB6fj/?igsh=MWhvMnVkMnJ1ZmpkdA==" target="_blank">
-                                    <i class="fa-regular fa-comment"></i>
-                                    <span>Comment</span>
-                                </a>
-
-                                <a href="https://www.instagram.com/reel/DZzuuRrB6fj/?igsh=MWhvMnVkMnJ1ZmpkdA==" target="_blank">
-                                    <i class="fa-solid fa-paper-plane"></i>
-                                    <span>Share</span>
-                                </a>
-
-                                <a href="https://www.instagram.com/reel/DZzuuRrB6fj/?igsh=MWhvMnVkMnJ1ZmpkdA==" target="_blank">
-                                    <i class="fa-regular fa-bookmark"></i>
-                                    <span>Save</span>
-                                </a>
-
-                            </div>
-
-                            <div class="reel-content">
-                                <h3>Turning concrete into masterpieces</h3>
-                                <p>📍 Malleshwaram, Bangalore</p>
-                                <span>#Sitework #Constructionworkers</span>
-                            </div>
-                        </div>
-
-                    </div>
-                    
-                    </div>
-
-                   <div class="swiper-slide">
-                        <div class="reel-card">
-                            <blockquote
-                                class="instagram-media"
-                                data-instgrm-permalink="https://www.instagram.com/reel/DZM9aWwRy4U/?igsh=MXZrdW1jMzVkaGlycg=="
-                                data-instgrm-version="14">
-                            </blockquote>
-
-                            <div class="reel-box">
-                                <div class="reel-icons">
-
-                                    <a href="https://www.instagram.com/reel/DZM9aWwRy4U/?igsh=MXZrdW1jMzVkaGlycg==" target="_blank">
-                                        <i class="fa-regular fa-heart"></i>
-                                        <span>Like</span>
-                                    </a>
-
-                                    <a href="https://www.instagram.com/reel/DZM9aWwRy4U/?igsh=MXZrdW1jMzVkaGlycg==" target="_blank">
-                                        <i class="fa-regular fa-comment"></i>
-                                        <span>Comment</span>
-                                    </a>
-
-                                    <a href="https://www.instagram.com/reel/DZM9aWwRy4U/?igsh=MXZrdW1jMzVkaGlycg==" target="_blank">
-                                        <i class="fa-solid fa-paper-plane"></i>
-                                        <span>Share</span>
-                                    </a>
-
-                                    <a href="https://www.instagram.com/reel/DZM9aWwRy4U/?igsh=MXZrdW1jMzVkaGlycg==" target="_blank">
-                                        <i class="fa-regular fa-bookmark"></i>
-                                        <span>Save</span>
-                                    </a>
-
-                                </div>
-
-                                <div class="reel-content">
-                                    <h3>Something exciting is taking shape in VV Puram</h3>
-                                    <p>📍 VV Puram, Bangalore</p>
-                                    <span>#UnderConstruction #BuildresHomes</span>
-                                </div>
-                            </div>
-
-                        </div>
-                   </div>
-
-                </div>
-
-                <div class="swiper-button-prev"></div>
-
-                <div class="swiper-button-next"></div>
-
-                <div class="swiper-pagination"></div>
-
-            </div>
-            
-            <div class="reel-dots"></div>
-        </div>
+      
     
     
         <!-- loan -->
@@ -1302,7 +1117,7 @@
                                 </div>
                                 <div class="testimonials-cards">
                                     <div class="testimonial-heading">
-                                        <h1>Baba Karu</h1>
+                                        <h1>Deepak Raj</h1>
                                         <div class="testimonial-underline"></div>
                                     </div>
                                     <div class="stars">
@@ -1313,8 +1128,8 @@
                                         <i class="fas fa-star"></i>
                                     </div>
                                     <div class="quotation"> <i class="fa-solid fa-quote-left"></i></div>
-                                    <p class="review">Builtline Construction did a great job on our home extension. The team was efficient, professional, and the work was completed to a high standard.</p>
-                                    <a href="https://www.google.com/maps/contrib/114785394766088010191/reviews?hl=en-GB" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google google-link"></i></a>
+                                    <p class="review">Very good team very good people</p>
+                                    <a href="https://www.google.com/maps/contrib/102861091712110336211/reviews/@12.8919182,76.6381612,9z/data=!3m1!4b1!4m3!8m2!3m1!1e1?hl=en-GB&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google google-link"></i></a>
                                 </div>
                                  <div class="testimonials-cards">
                                     <div class="testimonial-heading">
@@ -1336,7 +1151,7 @@
                                 </div>
                                 <div class="testimonials-cards">
                                     <div class="testimonial-heading">
-                                        <h1>Tarunkumar Nayak</h1>
+                                        <h1>Sudhir VN</h1>
                                         <div class="testimonial-underline"></div>
                                     </div>
                                     <div class="stars">
@@ -1347,8 +1162,8 @@
                                         <i class="fas fa-star"></i>
                                     </div>
                                     <div class="quotation"><i class="fa-solid fa-quote-left"></i></div>
-                                    <p class="review">Builtline Construction brilliantly turned our vision into reality! From concept to completion, their attention to detail, cutting-edge design, and unmatched craftsmanship were impressive</p>
-                                    <a href="https://www.google.com/maps/contrib/100567275533682103624/reviews/@13.8596057,76.6094413,8z/data=!3m1!4b1!4m3!8m2!3m1!1e1?hl=en-GB&amp;entry=ttu&amp;g_ep=EgoyMDI2MDEwNC4wIKXMDSoASAFQAw%3D%3D" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google google-link"></i></a>
+                                    <p class="review">We are happy with the progress of our construction so far. Mainly we like the updates that is received be it on WhatsApp daily and weekly update calls. We were rightly advices on our pile foundation..</p>
+                                    <a href="https://www.google.com/maps/contrib/107073673139962290397/reviews/@12.1945795,76.5989765,9z/data=!3m1!4b1!4m3!8m2!3m1!1e1?hl=en-GB&entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google google-link"></i></a>
                                 </div>
                                 <div class="testimonials-cards">
                                     <div class="testimonial-heading">
@@ -1401,11 +1216,15 @@
                     <div class="video-slider">
                         <div class="video-track">
                             <div class="video-card" data-video="0R89l-REln0">
-                                <img alt="youtube" src="https://img.youtube.com/vi/0R89l-REln0/maxresdefault.jpg"loading="lazy"  />
+                                <img alt="youtube" src="https://img.youtube.com/vi/0R89l-REln0/maxresdefault.jpg" loading="lazy"  />
                                 <span class="play-btn"></span>
                             </div>
-                            <div class="video-card" data-video="mQzt32HaYl8">
-                                <img alt="youtube" src="https://img.youtube.com/vi/mQzt32HaYl8/maxresdefault.jpg"loading="lazy"  />
+                            <div class="video-card" data-video="GkuerM9z-qw">
+                                <img alt="youtube" src="https://img.youtube.com/vi/GkuerM9z-qw/maxresdefault.jpg" loading="lazy"  />
+                                <span class="play-btn"></span>
+                            </div>
+                             <div class="video-card" data-video="mQzt32HaYl8">  
+                                <img alt="youtube" src="https://img.youtube.com/vi/mQzt32HaYl8/maxresdefault.jpg" loading="lazy"  />
                                 <span class="play-btn"></span>
                             </div>
                             <div class="video-card" data-video="f1oAE0lf-Ns">
@@ -1647,7 +1466,10 @@
         
         <div class="popup-form">
             <div class="popup-content">
-            <h4>Book Free Site Visit or Quotation</h4>
+            <div class="popup-image">
+                <img src="static/image/form-image1.png" alt="Get a Form" loading="lazy">
+            </div>
+            <h4>Get Free Quote</h4>
             <span id="closePopup">&times;</span>
             <form action="https://api.web3forms.com/submit" method="POST" id="consultationForm">
                 <input type="hidden" name="access_key" value="462cf8e3-d914-4b07-bbe8-3250879c29a1">
@@ -1679,7 +1501,7 @@
                 <button type="submit" class="consultation-submit-btn" id="bookConsultation">Book Free Consultation</button>
 
             </form>
-        </div>
+            </div>
         </div>
     </section>
 
@@ -2073,7 +1895,6 @@ const projectTypePieChart = new Chart(pieCtx, {
 <noscript><iframe async  height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-WXSFV86F" style="display:none;visibility:hidden" width="0"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
     <script  src="static/script.js" defer></script>
-    <script async src="https://www.instagram.com/embed.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+   
 </body>
 </html>
